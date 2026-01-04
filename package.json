@@ -1,0 +1,16 @@
+{
+  "name": "aquila",
+  "version": "0.1.0",
+  "description": "Aquila Language - secure, fast and simple web language",
+  "bin": {
+    "aquila": "cli/aquila.js"
+  },
+  "keywords": [
+    "language",
+    "web",
+    "secure",
+    "node",
+    "wasm"
+  ],
+  "license": "MIT"
+}

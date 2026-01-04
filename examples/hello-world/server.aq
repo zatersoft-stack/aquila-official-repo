@@ -1,0 +1,7 @@
+app = web.App()
+
+route GET "/" => (req, res) {
+  res.html("<h1>Hello Aquila</h1>")
+}
+
+app.listen(8080)
